@@ -1,0 +1,9 @@
+{
+  "appId": "com.budgeytracker.app",
+  "appName": "Budgey Tracker",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#F0F1F5"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "budgey-tracker",
+  "version": "1.0.0",
+  "description": "Simple, offline-first budget tracker Android app built with Capacitor",
+  "private": true,
+  "scripts": {
+    "build": "echo 'Static www bundle ready'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^6.1.2"
+  }
+}
